@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 ## I am  a CyberSecurity Learner.
 
 <p align="center">
-  <img src="./assets/hello.gif" alt="My Profile GIF" width="40" />
+  <img src="./assets/hello.gif" alt="My Profile GIF" width="40" /><br>
   One moment please...
 </p>
 
